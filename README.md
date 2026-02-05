@@ -119,7 +119,7 @@ questions = analyzer.generate_interview_questions(resume_data, job, match_score)
 ## 🏗️ Project Structure
 
 ```
-Project_lab/
+AI_Recruitment_Agent/
 ├── src/
 │   ├── __init__.py
 │   ├── resume_parser.py      # Resume parsing and extraction
@@ -207,10 +207,6 @@ pytest --cov=src --cov-report=html
 - Advanced NLP for better text analysis
 - Machine learning model for improved matching
 - Multi-language support
-
-## 📄 License
-
-This project is open source and available under the MIT License.
 
 ## 🤝 Contributing
 
